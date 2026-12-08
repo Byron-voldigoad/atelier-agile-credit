@@ -11,7 +11,7 @@ from refactoring_credit import (
 def test_demande_valide_et_acceptable():
     res = traiter_demande_credit("Alice", 240_000, 24, 50_000)
     assert res["valide"] is True
-    assert res["acceptable"] is False
+    assert res["acceptable"] is True
     assert res["echeance"] == 10000.0
     assert formater_resultat_demande(res) == "Demande acceptable"
 
